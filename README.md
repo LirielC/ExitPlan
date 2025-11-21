@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ExitPlan
 
-## Getting Started
+O ExitPlan é um sistema simples para ajudar pessoas a organizarem suas assinaturas mensais (como Netflix, Spotify, academias, etc). A ideia principal é evitar aquela surpresa na fatura do cartão e facilitar o cancelamento de serviços que você não usa mais.
 
-First, run the development server:
+## O que o projeto faz
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Hoje, o sistema permite:
+1. Criar uma conta pessoal.
+2. Cadastrar suas assinaturas informando valor, data de cobrança e ciclo (mensal ou anual).
+3. Visualizar o gasto total mensal.
+4. Receber notificações (por enquanto simuladas) antes da data de renovação.
+5. Ter um link direto para a página de cancelamento de cada serviço.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Como foi construído
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+O projeto utiliza tecnologias modernas e padrão de mercado:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Next.js**: É a base de tudo. Usamos a versão mais recente (App Router) para criar tanto as telas quanto a API.
+- **TypeScript**: Para garantir que o código seja mais seguro e com menos erros.
+- **Tailwind CSS**: Para estilizar as telas de forma rápida e responsiva.
+- **Shadcn/UI**: Uma biblioteca de componentes que nos dá botões, formulários e cards com visual limpo e profissional.
+- **Prisma & SQLite**: O Prisma é usado para conversar com o banco de dados. Escolhemos SQLite por ser um arquivo local simples, ideal para começar sem precisar configurar servidores complexos.
+- **NextAuth.js**: Para gerenciar o login e a segurança das contas.
 
-## Learn More
+## Como rodar no seu computador
 
-To learn more about Next.js, take a look at the following resources:
+Se você quiser testar ou modificar o projeto:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Certifique-se de ter o Node.js instalado.
+2. Instale as dependências com `npm install`.
+3. Crie o banco de dados local com `npx prisma db push`.
+4. Inicie o servidor com `npm run dev`.
+5. Acesse `http://localhost:3000` no seu navegador.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Próximos passos
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+O projeto ainda está em evolução. As próximas melhorias planejadas são:
+- Integração real com envio de e-mails.
+- Envio de mensagens via WhatsApp.
+- Melhoria na visualização de gastos anuais.
